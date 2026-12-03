@@ -11,19 +11,19 @@
       "description": "Лёгкая страница «сайт в разработке»"
     },
     {
-      "name": "moscow",
-      "title": "ChurchHella — Москва",
-      "description": "Сайт ChurchHella (как на ru01): Офис Москва, ул. Дзержинского 34, +7 (495) 539-18-20"
+      "name": "ru01",
+      "title": "ru01 — ChurchHella, Москва",
+      "description": "Сайт ru01: Офис Москва, ул. Дзержинского 34, +7 (495) 539-18-20"
     },
     {
-      "name": "omsk",
-      "title": "ChurchHella — Омск",
-      "description": "Сайт ChurchHella (как на ru03): Офис Омск, ул. Дзержинского 7, +7 (3812) 48-27-15"
+      "name": "ru02",
+      "title": "ru02 — ChurchHella, Новосибирск",
+      "description": "Сайт ru02: Офис Новосибирск, ул. Ленина 9, +7 (913) 729-48-56"
     },
     {
-      "name": "novosibirsk",
-      "title": "ChurchHella — Новосибирск",
-      "description": "Сайт ChurchHella (как на ru02): Офис Новосибирск, ул. Ленина 9, +7 (913) 729-48-56"
+      "name": "ru03",
+      "title": "ru03 — ChurchHella, Омск",
+      "description": "Сайт ru03: Офис Омск, ул. Дзержинского 7, +7 (3812) 48-27-15"
     }
   ]
 }
