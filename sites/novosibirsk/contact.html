@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты — ChurchHella</title>
+<meta name="description" content="Свяжитесь с ChurchHella: обсудить проект, задать вопрос по сопровождению или узнать про вакансии.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      ChurchHella
+      <span class="brand-sub ru">офис в Новосибирске</span>
+      <span class="brand-sub en">Novosibirsk office</span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav">
+      <a href="index.html"><span class="ru">Главная</span><span class="en">Home</span></a>
+      <a href="about.html"><span class="ru">О компании</span><span class="en">About</span></a>
+      <a href="services.html"><span class="ru">Услуги</span><span class="en">Services</span></a>
+      <a href="cases.html"><span class="ru">Кейсы</span><span class="en">Case studies</span></a>
+      <a href="contact.html" aria-current="page"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button data-lang-btn="ru">RU</button>
+        <button data-lang-btn="en">EN</button>
+      </div>
+      <a href="contact.html" class="btn btn-ghost"><span class="ru">Обсудить проект</span><span class="en">Start a project</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:50px;">
+  <div class="container" style="grid-template-columns:1fr; max-width:760px;">
+    <div class="eyebrow-line"><span class="ru">Контакты</span><span class="en">Contact</span></div>
+    <h1>
+      <span class="ru">Расскажите, что нужно сделать</span>
+      <span class="en">Tell us what needs to get done</span>
+    </h1>
+    <p class="lede">
+      <span class="ru">Отвечаем в течение рабочего дня. Если задача срочная — пометьте это в сообщении.</span>
+      <span class="en">We reply within one business day. If the task is urgent, mention it in your message.</span>
+    </p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="info-grid">
+      <div>
+        <h2><span class="ru">Написать напрямую</span><span class="en">Reach out directly</span></h2>
+        <dl class="field-list">
+          <dt><span class="ru">Почта для проектов</span><span class="en">Project inquiries</span></dt>
+          <dd><a href="mailto:hello@churchhella.com">hello@churchhella.com</a></dd>
+          <dt><span class="ru">Почта для сопровождения</span><span class="en">Support inquiries</span></dt>
+          <dd><a href="mailto:support@churchhella.com">support@churchhella.com</a></dd>
+          <dt id="careers"><span class="ru">Вакансии</span><span class="en">Careers</span></dt>
+          <dd><a href="mailto:jobs@churchhella.com">jobs@churchhella.com</a></dd>
+          <dt><span class="ru">Телефон</span><span class="en">Phone</span></dt>
+          <dd><a href="tel:+79137294856">+7 (913) 729-48-56</a></dd>
+          <dt><span class="ru">Адрес</span><span class="en">Address</span></dt>
+          <dd><span class="ru">г. Новосибирск, ул. Ленина, д. 9</span><span class="en">9 Lenina St., Novosibirsk, Russia</span></dd>
+        </dl>
+      </div>
+      <div>
+        <h2><span class="ru">Или оставьте заявку</span><span class="en">Or send a request</span></h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); this.reset(); document.getElementById('form-note').style.display='block';">
+          <div>
+            <label for="name"><span class="ru">Имя</span><span class="en">Name</span></label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div>
+            <label for="email"><span class="ru">Почта</span><span class="en">Email</span></label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div>
+            <label for="message"><span class="ru">Коротко о задаче</span><span class="en">Briefly, about the task</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="justify-self:start;">
+            <span class="ru">Отправить</span><span class="en">Send</span>
+          </button>
+          <p id="form-note" style="display:none; font-size:.9rem; color:var(--accent-deep);">
+            <span class="ru">Спасибо, заявка получена — ответим в течение рабочего дня.</span>
+            <span class="en">Thanks, we've got your request — we'll reply within a business day.</span>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:12px;">
+          <span class="brand-mark" aria-hidden="true"></span> ChurchHella
+        </a>
+        <p><span class="ru">Разработка и сопровождение программного обеспечения для среднего и крупного бизнеса.</span><span class="en">Software development and support for mid-size and large businesses.</span></p>
+      </div>
+      <div>
+        <h4><span class="ru">Разделы</span><span class="en">Sections</span></h4>
+        <ul>
+          <li><a href="about.html"><span class="ru">О компании</span><span class="en">About</span></a></li>
+          <li><a href="services.html"><span class="ru">Услуги</span><span class="en">Services</span></a></li>
+          <li><a href="cases.html"><span class="ru">Кейсы</span><span class="en">Case studies</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="ru">Компания</span><span class="en">Company</span></h4>
+        <ul>
+          <li><a href="contact.html"><span class="ru">Контакты</span><span class="en">Contact</span></a></li>
+          <li><a href="contact.html#careers"><span class="ru">Вакансии</span><span class="en">Careers</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="ru">Контакты</span><span class="en">Contact</span></h4>
+        <ul>
+          <li><a href="mailto:hello@churchhella.com">hello@churchhella.com</a></li>
+          <li><a href="tel:+79137294856">+7 (913) 729-48-56</a></li>
+          <li><span class="ru">г. Новосибирск, ул. Ленина, д. 9</span><span class="en">9 Lenina St., Novosibirsk</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ChurchHella. <span class="ru">Все права защищены.</span><span class="en">All rights reserved.</span></span>
+      <span>__DOMAIN__</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

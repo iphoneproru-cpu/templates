@@ -13,12 +13,17 @@
     {
       "name": "moscow",
       "title": "ChurchHella — Москва",
-      "description": "Сайт ChurchHella (как на ru01/ru02): Офис Москва, ул. Дзержинского 34, +7 (495) 539-18-20"
+      "description": "Сайт ChurchHella (как на ru01): Офис Москва, ул. Дзержинского 34, +7 (495) 539-18-20"
     },
     {
       "name": "omsk",
       "title": "ChurchHella — Омск",
       "description": "Сайт ChurchHella (как на ru03): Офис Омск, ул. Дзержинского 7, +7 (3812) 48-27-15"
+    },
+    {
+      "name": "novosibirsk",
+      "title": "ChurchHella — Новосибирск",
+      "description": "Сайт ChurchHella (как на ru02): Офис Новосибирск, ул. Ленина 9, +7 (913) 729-48-56"
     }
   ]
 }
